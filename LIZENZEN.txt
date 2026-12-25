@@ -1,0 +1,15 @@
+Kamin benutzt fremde Arbeit. Danke dafür.
+
+Motor
+  llama.cpp (MIT), https://github.com/ggml-org/llama.cpp, wird beim ersten Start geladen
+  whisper.cpp (MIT), https://github.com/ggml-org/whisper.cpp, nur wenn du das Diktieren einrichtest
+
+Oberfläche
+  React Bits von David Haz, https://reactbits.dev (MIT mit Commons Clause)
+    "ThoughtLine" und "PromptBar" waren Vorlage für die Denkzeile und die Eingabeleiste.
+    Beide sind hier umgebaut und ohne React neu geschrieben.
+  Electron (MIT), marked (MIT), DOMPurify (MPL-2.0 oder Apache-2.0), highlight.js (BSD-3-Clause),
+  KaTeX (MIT), PDF.js (Apache-2.0), Lucide (ISC)
+
+Schriften
+  Literata und Hanken Grotesk (SIL Open Font License 1.1)

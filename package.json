@@ -1,0 +1,12 @@
+{
+  "name": "kamin",
+  "productName": "Kamin",
+  "version": "1.1.2-computer",
+  "description": "Lokale KI-Modelle laden und benutzen",
+  "author": "Kamin",
+  "license": "MIT",
+  "private": true,
+  "main": "src/main.js",
+  "scripts": { "start": "electron ." },
+  "devDependencies": { "electron": "45.8.1" }
+}

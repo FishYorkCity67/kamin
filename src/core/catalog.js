@@ -1,0 +1,24 @@
+'use strict';
+// Handverlesene Modelle. Dateien, Größen und Prüfsummen kommen live von Hugging Face.
+// prefer: bevorzugte Fassung (Teil des Dateinamens), falls nicht die Ampel wählen soll.
+module.exports = [
+  { repo: 'SC117/Qwen4-35B-A3B-abliterated-UD-GGUF', title: 'Qwen4 35B A3B Abliterated', maker: 'Qwen, bearbeitet von SC117', totalB: 35.9, activeB: 3.9, arch: 'qwen4exp', group: 'frei', star: true, text: 'Großes Allround-Modell, das pro Wort nur einen kleinen Teil von sich benutzt. Lehnt kaum Fragen ab.' },
+  { repo: 'huihui-ai/Huihui-Inkling-2-Mini-abliterated-GGUF', title: 'Inkling 2 Mini Abliterated', maker: 'Thinking Machines, bearbeitet von huihui-ai', totalB: 26.1, activeB: 3.1, arch: 'inkling2_loop', group: 'frei', text: 'Etwas kleiner als Qwen4 und braucht deshalb weniger RAM. Lehnt kaum Fragen ab.' },
+  { repo: 'mradermacher/Huihui-Qwen3.6-35B-A3B-abliterated-GGUF', title: 'Qwen3.6 35B A3B Abliterated', maker: 'Qwen, bearbeitet von huihui-ai', totalB: 34.7, activeB: 3, arch: 'qwen35moe', group: 'frei', text: 'Der Vorgänger von Qwen4, ohne zusätzliche Tabelle und damit der kleinere Download.' },
+  { repo: 'huihui-ai/Huihui-gemma-4-E4B-it-qat-q4_0-unquantized-abliterated-GGUF', title: 'Gemma 4 E4B Abliterated', maker: 'Google, bearbeitet von huihui-ai', totalB: 7.5, activeB: 7.5, arch: 'gemma4', group: 'frei', text: 'Kompakt und flott, passt auf kleine Grafikkarten. Lehnt kaum Fragen ab.' },
+  { repo: 'huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF', title: 'Qwen3.8 27B Abliterated', maker: 'Qwen, bearbeitet von huihui-ai', totalB: 27.3, activeB: 27.3, arch: 'qwen35', group: 'frei', text: 'Rechnet für jedes Wort mit dem ganzen Modell. Gründlich, aber fordernd.' },
+  { repo: 'unsloth/Qwen4-35B-A3B-GGUF', title: 'Qwen4 35B A3B', maker: 'Qwen', totalB: 35.9, activeB: 3.9, arch: 'qwen4exp', group: 'gross', text: 'Das Original mit den üblichen Schutzregeln. Versteht auch Bilder.' },
+  { repo: 'unsloth/Inkling-2-Mini-GGUF', title: 'Inkling 2 Mini', maker: 'Thinking Machines', totalB: 26.1, activeB: 3.1, arch: 'inkling2_loop', group: 'gross', text: 'Sparsames Expertenmodell, das in 16 GB RAM gut Platz findet.' },
+  { repo: 'unsloth/gemma-4-26B-A4B-it-GGUF', title: 'Gemma 4 26B A4B', maker: 'Google', totalB: 25.2, activeB: 4, arch: 'gemma4', group: 'gross', text: 'Expertenmodell von Google für Text und Bilder.' },
+  { repo: 'ggml-org/gpt-oss-20b-GGUF', title: 'gpt-oss 20B', maker: 'OpenAI', totalB: 20.9, activeB: 4.2, arch: 'gpt-oss', group: 'gross', text: 'Offenes Modell von OpenAI, das vor dem Antworten nachdenkt.' },
+  { repo: 'prism-ml/Ternary-Bonsai-2.5-27B-GGUF', title: 'Bonsai 2.5 27B', maker: 'Prism ML', totalB: 27.3, activeB: 27.3, arch: 'qwen35', group: 'gross', prefer: 'PTQ1_0.gguf', text: 'Ein 27-Milliarden-Modell, extrem klein gepackt. Passt fast ganz auf 6 GB Grafikspeicher.' },
+  { repo: 'unsloth/Qwen3.8-Flash-Next-GGUF', title: 'Qwen3.8 Flash Next 125B', maker: 'Qwen', totalB: 125.7, activeB: 4.9, arch: 'qwen4exp', group: 'gross', text: 'Riesig. Gedacht für Rechner mit 64 GB RAM oder mehr.' },
+  { repo: 'ornith-ai/Ornith-1.5-9B-GGUF', title: 'Ornith 1.5 9B', maker: 'Ornith AI', totalB: 9, activeB: 9, arch: 'qwen35', group: 'klein', text: 'Beliebtes Modell der Mittelklasse für Text und Bilder.' },
+  { repo: 'unsloth/Qwen3.5-9B-GGUF', title: 'Qwen3.5 9B', maker: 'Qwen', totalB: 9, activeB: 9, arch: 'qwen35', group: 'klein', text: 'Solides Alltagsmodell, spricht gut Deutsch und versteht Bilder.' },
+  { repo: 'unsloth/gemma-4-E4B-it-GGUF', title: 'Gemma 4 E4B', maker: 'Google', totalB: 7.5, activeB: 7.5, arch: 'gemma4', group: 'klein', text: 'Für Laptops gemacht, versteht Bilder.' },
+  { repo: 'unsloth/Qwen3.5-4B-GGUF', title: 'Qwen3.5 4B', maker: 'Qwen', totalB: 4.2, activeB: 4.2, arch: 'qwen35', group: 'klein', text: 'Schnell und sparsam, gut für kurze Aufgaben.' },
+  { repo: 'Nanbeige/Nanbeige4.3-3B-GGUF', title: 'Nanbeige 4.3 3B', maker: 'Nanbeige', totalB: 4.2, activeB: 4.2, arch: 'nanbeige', group: 'klein', text: 'Kleines Modell, das ausführlich nachdenkt.' },
+  { repo: 'mradermacher/Huihui-Qwen3.5-4B-abliterated-GGUF', title: 'Qwen3.5 4B Abliterated', maker: 'Qwen, bearbeitet von huihui-ai', totalB: 4.2, activeB: 4.2, arch: 'qwen35', group: 'frei', prefer: 'Q4_K_M.gguf', text: 'Klein und flott, versteht Bilder. Lehnt kaum Fragen ab.' },
+  { repo: 'Vortecks/LFM3-1.7B-Heretic-Abliterated-GGUF', title: 'LFM3 1.7B Abliterated', maker: 'Liquid AI, bearbeitet von Vortecks', totalB: 1.7, activeB: 1.7, arch: 'lfm3', group: 'frei', prefer: 'Q4_K_M.gguf', text: 'Winzig und sehr schnell. Für schwere Fragen zu klein. Lehnt kaum Fragen ab.' },
+  { repo: 'LiquidAI/LFM3-1.7B-GGUF', title: 'LFM3 1.7B', maker: 'Liquid AI', totalB: 1.7, activeB: 1.7, arch: 'lfm3', group: 'klein', prefer: 'Q4_K_M.gguf', text: 'Winzig und sehr schnell. Gut zum Ausprobieren, für schwere Fragen zu klein.' },
+];
